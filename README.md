@@ -2,7 +2,7 @@
 
 [開啟公開試用站](https://nheslai.github.io/course-scheduling-playground/) · [回報問題或建議](https://github.com/NhesLai/course-scheduling-playground/issues/new/choose) · [完整原始碼](https://github.com/NhesLai/course-scheduling-pages)
 
-試用站使用虛構示範資料，每個人的修改各自保存在自己的瀏覽器，不會讀取或更動內湖國小正式資料庫。
+試用站使用虛構示範資料，每個人的修改各自保存在自己的瀏覽器。
 
 可測試：三階段配課、一至六年級科目與節數、同格單雙週課程、拖曳排課、自動排課、衝堂檢查、教師鐘點 Excel、版本與備份。
 
